@@ -1,4 +1,4 @@
-import Food from "../models/temp.js";
+import Food from "../models/foodModel.js";
 
 // Create Food
 const createFood = async (req, res) => {
